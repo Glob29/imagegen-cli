@@ -1,0 +1,14 @@
+{
+  "provider": "apify",
+  "order": ["apify", "openai", "fal"],
+  "models": {
+    "apify": "jindrich.bar/qwen-image-2512",
+    "openai": "black-forest-labs/flux.2-pro",
+    "fal": "fal-ai/qwen-image"
+  },
+  "baseUrl": "https://api.proxyapi.ru",
+  "keys": {
+    "openai": "PUT_YOUR_KEY_HERE",
+    "fal": "PUT_YOUR_KEY_HERE"
+  }
+}

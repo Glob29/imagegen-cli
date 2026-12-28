@@ -1,0 +1,30 @@
+{
+  "name": "imagegen-cli",
+  "version": "1.0.0",
+  "description": "Generate images from the command line via Apify, OpenAI-compatible gateways, fal, Replicate, DashScope and OpenRouter. No dependencies.",
+  "type": "module",
+  "bin": {
+    "imagegen": "bin/imagegen.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "imagegen.example.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test/cli.test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "image-generation",
+    "cli",
+    "qwen-image",
+    "apify",
+    "openai"
+  ],
+  "license": "MIT"
+}
